@@ -22,7 +22,7 @@ Once it was running, I gave it the treatment it deserves on a modern phone:
 - **Gyroscope aiming**, with calibration and sensitivity in the game options.
 - **Touch controls that work on tall screens**: swiping from the edges to aim no longer triggers Android's back gesture.
 - **A crash that closed the game** after going back to the menu from a mission a few times is fixed. It was a bug in the original 2011 engine.
-- **The Gameloft logo at startup**, as in the original APK, while the game loads.
+- **The animated Gameloft intro at startup** ("Gameloft Montreal presents"), the one from the other versions of the game: it was in the Android game data, but the Android version never played it. Tap or click to skip it.
 - **Settings**: long-press the game icon → **Settings**: graphics quality, frame rate limit (max, 90 or 60) and an **Anti-aliasing** on/off switch for phones that have trouble with it.
 
 [![HD textures, before and after](screenshots/hd-textures-before-after.png)](screenshots/hd-textures-before-after.png)
