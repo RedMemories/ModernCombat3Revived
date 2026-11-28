@@ -23,7 +23,8 @@ Once it was running, I gave it the treatment it deserves on a modern phone:
 - **Touch controls that work on tall screens**: swiping from the edges to aim no longer triggers Android's back gesture.
 - **A crash that closed the game** after going back to the menu from a mission a few times is fixed. It was a bug in the original 2011 engine.
 - **The animated Gameloft intro at startup** ("Gameloft Montreal presents"), the one from the other versions of the game: it was in the Android game data, but the Android version never played it. Tap or click to skip it.
-- **Settings**: long-press the game icon → **Settings**: graphics quality, frame rate limit (max, 90 or 60) and an **Anti-aliasing** on/off switch for phones that have trouble with it.
+- **iOS effects that were hidden in the Android engine**: the lens distortion when you look through a sniper scope, and the motion blur when you turn the camera quickly. Both were in the Android game, but never turned on.
+- **Settings**: long-press the game icon → **Settings**: graphics quality, frame rate limit (max, 90 or 60), an **Anti-aliasing** on/off switch for phones that have trouble with it, **Motion blur** on/off, and **Unlock all missions and the Extreme difficulty** (your save is not changed).
 
 [![HD textures, before and after](screenshots/hd-textures-before-after.png)](screenshots/hd-textures-before-after.png)
 
