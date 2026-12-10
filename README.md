@@ -23,7 +23,7 @@ Once it was running, I gave it the treatment it deserves on a modern phone:
 - **Touch controls that work on tall screens**: swiping from the edges to aim no longer triggers Android's back gesture.
 - **A crash that closed the game** after going back to the menu from a mission a few times is fixed. It was a bug in the original 2011 engine.
 - **Slow-motion moments no longer freeze the game.** At today's frame rates the 2011 engine computed zero game time for a frame in slow motion (quick-time events, the bridge in Mission 1), and the aim ended up in an endless loop. Each frame now gets at least one millisecond of game time.
-- **Gameplay fixes**: walls no longer turn see-through when you stand right next to them, the rocket launcher in Mission 11 can always be picked up (with touch, keyboard or controller), the briefing narrator always finishes speaking, and the eyelids of the wake-up scenes cover wide screens edge to edge.
+- **Gameplay fixes**: walls no longer turn see-through when you stand right next to them, the rocket launcher in Mission 11 can always be picked up (with touch, keyboard or controller), the briefing narrator always finishes speaking, the eyelids of the wake-up scenes cover wide screens edge to edge, the on-foot controls no longer show up on the gunship in Mission 2, and distant buildings no longer flicker in open areas (the camera only gets its closer clipping distance when something is right in front of it).
 - **The animated Gameloft intro at startup** ("Gameloft Montreal presents"), the one from the other versions of the game: it was in the Android game data, but the Android version never played it. Tap or click to skip it.
 - **iOS effects that were hidden in the Android engine**: the lens distortion when you look through a sniper scope, the motion blur when you turn the camera quickly, the glow around bright lights, and the screen effects of the scripted moments (flash, blur, radial blur, freeze-frame). They were all in the Android game, but never turned on.
 - **Settings**: long-press the game icon → **Settings**: graphics quality, frame rate limit (max, 90 or 60), an **Anti-aliasing** on/off switch for phones that have trouble with it, **Motion blur** and **Light glow** on/off, and **Unlock all missions and the Extreme difficulty** (your save is not changed).
@@ -64,6 +64,8 @@ Requirements: 64-bit Android phone with **Android 10 or newer**, about **4 GB** 
 2. Double-click `ModernCombat3Revived.exe`
 
 Nothing else to install. It needs a graphics card with Direct3D 11. Keyboard and mouse (WASD, mouse to aim, left click fire, right click aim, R reload, G grenade, Shift sprint, Esc pause) or a controller. During cutscenes the mouse works as a finger: click and drag for the on-screen actions, like sliding down the rope in the first mission. All the controls and options are in `README.txt` inside the zip.
+
+**Settings on PC**: hold **Shift** while starting the game, or double-click `Settings.bat`, to open the settings window: full screen or window size, frame rate limit, anti-aliasing, graphics quality, light glow, motion blur, language, mouse sensitivity and unlock all missions. They're saved in `settings.ini` next to the game, and updates don't overwrite it.
 
 Your PC save is in the `save\app` folder: click **REVIVED by RedMemories** in the main menu to open it. Phone and PC saves are the same file, so you can move your progress between them.
 
